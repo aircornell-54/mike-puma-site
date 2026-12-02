@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T03:58:14.054Z",
+ "updatedAt": "2026-12-02T12:07:45.953Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,24 @@
   }
  ],
  "stories": [
+  {
+   "title": "Five Giants whose sparks have them atop the NFC East — and five who need to do more down the stretch",
+   "link": "https://nypost.com/2026/12/02/sports/five-giants-breakout-players-five-under-performers/",
+   "date": "2026-12-02T11:20:00.000Z",
+   "excerpt": "It will take plenty more good football for the Giants to secure their first division title since 2011, but so far, they have been up to that task.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fj-j-mccarthy-18-new-150404126.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "Men’s Basketball Tames Terriers",
+   "link": "https://fordhamsports.com/news/2026/12/1/mens-basketball-mens-basketball-tames-terriers.aspx",
+   "date": "2026-12-02T03:43:00.000Z",
+   "excerpt": "Men's basketball defeats BU, 65-55.",
+   "image": "https://fordhamsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/BU_post_main.jpg",
+   "source": "Fordham Athletics",
+   "beat": "fordham"
+  },
   {
    "title": "Giants’ late-game stability proving to be a difference-maker",
    "link": "https://nypost.com/2026/12/01/sports/giants-late-game-stability-proving-to-be-a-difference-maker/",
