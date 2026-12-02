@@ -10,23 +10,37 @@
 </head>
 <body>
 <div class="ticker" id="ticker"><span class="ticker-track">Loading the latest headlines</span></div>
-<header class="mast"><h1>Mike Puma</h1><p>New York Post / Mets / Fordham</p></header>
+<div class="wrap">
+<header class="mast"><h1><a href="index.html">Mike Puma</a></h1><p>New York Post / Mets / Fordham</p></header>
 <nav>
 <a href="index.html" class="on">Home</a>
-<a href="mets.html">Mets</a>
-<a href="fordham.html">Fordham</a>
-<a href="about.html">About</a>
+<a href="archive.html">Archive</a>
+<a href="about.html">Bio</a>
 </nav>
-<main>
-<h2>Daily Take</h2>
-<div id="daily-take"><p class="empty">New video coming soon.</p></div>
-<h2>Mike&rsquo;s Latest in the New York Post</h2>
-<div class="grid" data-beat="mike" data-limit="6"></div>
-<h2>Mets News</h2>
-<div class="grid" data-beat="mets" data-limit="6"></div>
-<h2>Fordham Rams</h2>
-<div class="grid" data-beat="fordham" data-limit="3"></div>
-</main>
+<div class="layout">
+  <aside class="col-left">
+    <section class="box orange"><h2>Daily Take</h2><div id="daily-take"><p class="empty">New video coming soon.</p></div></section>
+    <section class="box bio">
+      <h2>About Mike</h2>
+      <div class="photo">Add photo</div>
+      <p>Mike Puma covers the New York Mets for the New York Post.</p>
+      <a class="more" href="about.html">Read full bio</a>
+    </section>
+    <section class="box maroon" id="follow-box" style="display:none"><h2>Follow Mike</h2><div class="links"></div></section>
+    <section class="box" id="contact-box" style="display:none"><h2>Contact</h2><div class="links"></div></section>
+  </aside>
+  <main class="col-main">
+    <div id="hero"><p class="empty">Loading.</p></div>
+    <h2 class="sect">More from Mike</h2>
+    <div class="grid" id="mike-grid"></div>
+    <a class="more" href="archive.html?beat=mike">More Post stories</a>
+  </main>
+  <aside class="col-right">
+    <section class="box"><h2>Mets News</h2><div id="mets-list"></div><a class="more" href="archive.html?beat=mets">More Mets news</a></section>
+    <section class="box maroon"><h2>Fordham Rams</h2><div id="fordham-list"></div><a class="more" href="archive.html?beat=fordham">More Fordham news</a></section>
+  </aside>
+</div>
+</div>
 <footer>Links go to the original publishers. <span id="updated"></span></footer>
 <script src="render.js"></script>
 </body>
