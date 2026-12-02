@@ -42,7 +42,7 @@
     }
 
     // Right column lists
-    [['mets-list', 'mets'], ['fordham-list', 'fordham']].forEach(([id, beat]) => {
+    [['giants-list', 'giants'], ['fordham-list', 'fordham']].forEach(([id, beat]) => {
       const el = $(id);
       if (!el) return;
       const items = by(beat).slice(0, 5);

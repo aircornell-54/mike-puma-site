@@ -8,7 +8,7 @@ const parser = new Parser({
   headers: { 'User-Agent': UA },
   customFields: { item: [['media:content', 'mediaContent'], ['media:thumbnail', 'mediaThumb']] }
 });
-const KEEP = { mike: 500, mets: 300, fordham: 300 };
+const KEEP = { mike: 500, giants: 300, fordham: 300 };
 
 const clean = (s = '') =>
   s.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();

@@ -8,15 +8,21 @@
       "limit": 12
     },
     {
-      "beat": "mets",
-      "name": "MLB.com Mets",
-      "url": "https://www.mlb.com/mets/feeds/news/rss.xml",
+      "beat": "giants",
+      "name": "Big Blue View",
+      "url": "https://www.bigblueview.com/rss/current.xml",
       "limit": 10
     },
     {
-      "beat": "mets",
+      "beat": "giants",
+      "name": "New York Post",
+      "url": "https://nypost.com/tag/new-york-giants/feed/",
+      "limit": 10
+    },
+    {
+      "beat": "giants",
       "name": "Google News",
-      "url": "https://news.google.com/rss/search?q=%22New+York+Mets%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/search?q=%22New+York+Giants%22+when:2d&hl=en-US&gl=US&ceid=US:en",
       "limit": 10
     },
     {
