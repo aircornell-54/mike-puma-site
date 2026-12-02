@@ -1,0 +1,7 @@
+{
+  "name": "mike-puma-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "scrape": "node scrape.js" },
+  "dependencies": { "rss-parser": "^3.13.0" }
+}
