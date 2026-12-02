@@ -79,7 +79,9 @@ async function pull(src) {
 
   // Merge new with saved archive. Keep images we already found.
   const map = new Map();
-  for (const s of previous.stories || []) map.set(s.link, s);
+  // Only keep saved stories whose beat and source are still in config.
+  const allowed = new Set(config.sources.map((x) => x.beat + '|' + x.name));
+  for (const s of previous.stories || []) if (allowed.has(s.beat + '|' + s.source)) map.set(s.link, s);
   for (const s of fresh) {
     const old = map.get(s.link);
     map.set(s.link, { ...s, image: s.image || (old && old.image) || '' });

@@ -29,12 +29,18 @@
       "beat": "fordham",
       "name": "Fordham Athletics",
       "url": "https://fordhamsports.com/rss.aspx",
+      "limit": 15
+    },
+    {
+      "beat": "fordham",
+      "name": "New York Post",
+      "url": "https://nypost.com/tag/fordham-rams/feed/",
       "limit": 10
     },
     {
       "beat": "fordham",
-      "name": "Google News",
-      "url": "https://news.google.com/rss/search?q=%22Fordham+Rams%22+when:7d&hl=en-US&gl=US&ceid=US:en",
+      "name": "New York Post",
+      "url": "https://nypost.com/tag/fordham/feed/",
       "limit": 10
     }
   ],
