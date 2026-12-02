@@ -1,1 +1,454 @@
-{"updatedAt":null,"status":[],"stories":[],"videos":[]}
+{
+  "updatedAt": "2026-12-02T02:32:16.970Z",
+  "status": [
+    {
+      "beat": "mike",
+      "source": "New York Post",
+      "ok": true,
+      "count": 12
+    },
+    {
+      "beat": "mets",
+      "source": "MLB.com Mets",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "beat": "mets",
+      "source": "Google News",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "beat": "fordham",
+      "source": "Fordham Athletics",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "beat": "fordham",
+      "source": "Google News",
+      "ok": true,
+      "count": 10
+    }
+  ],
+  "stories": [
+    {
+      "title": "Without agreement on new CBA, MLB announces plans to commence lockout",
+      "link": "https://www.mlb.com/mets/news/mlb-lockout-begins-december-2-2026",
+      "date": "2026-12-02T01:52:00.000Z",
+      "excerpt": "",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    },
+    {
+      "title": "Tarik Skubal quickly rejoins MLBPA’s executive subcommittee after ‘honest mistake’",
+      "link": "https://nypost.com/2026/12/01/sports/tarik-skubal-quickly-rejoins-mlbpas-executive-subcommittee/",
+      "date": "2026-12-02T01:48:52.000Z",
+      "excerpt": "Tarik Skubal’s resignation from the MLBPA’s executive subcommittee was short-lived.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "Carson Benge sees bright Mets future after landing $130 million extension",
+      "link": "https://nypost.com/2026/12/01/sports/carson-benge-sees-bright-mets-future-after-landing-130-million-extension/",
+      "date": "2026-12-02T01:16:21.000Z",
+      "excerpt": "The New York Mets signed rookie Carson Benge to an eight-year, $130 million contract extension that includes a ninth-year club option.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "Tarik Skubal gets a lavish introduction at Citi Field after the Mets bet big on their new ace - Manistee News Advocate",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYVVHTENyUmwtSzlSS2xVZE9heTRQazlpWkFqM1dzMG5OYnNxVk9ZWnh0djgydjZrazBqM0gzRnp3S2Q5R1lLMWdvY2puc0hLTmZtVXNlTXhMNHVtTVdreFM2bF9hRVNtWHF2blcyVktzUlBnUkMzRElFWU9VYmdpVGZ2b0FDdjZ5dGRaeEZnNVdMYzZuUExsdFpka2pKZVZiaVNDRFhBRQ?oc=5",
+      "date": "2026-12-02T01:03:18.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "Tarik Skubal eyes Knicks-like title celebration after $450 million splash to be Mets ace",
+      "link": "https://nypost.com/2026/12/01/sports/tarik-skubal-eyes-knicks-like-title-celebration-after-450-million-mets-deal/",
+      "date": "2026-12-02T01:02:15.000Z",
+      "excerpt": "Two-time Cy Young winner Tarik Skubal aims to bring a championship to New York after signing a record 9-year, $450 million deal with the Mets.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "A letter to baseball fans from Commissioner Rob Manfred",
+      "link": "https://www.mlb.com/mets/news/commissioner-letter-to-fans-december-2026",
+      "date": "2026-12-02T00:00:12.000Z",
+      "excerpt": "",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    },
+    {
+      "title": "Tarik Skubal set for New York stage, 'not afraid of the boos' - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTBFTEY0RXpWdUp1dV9rd01xZlBYRHFMb2VLWHZxSm5jTVBXYVY3a2VzdFZnSnUzNVhwTzRpUktMTE1VQk1rNnpUc3pKekRYZ2lfNTh2NnlMQktEMUtXQno3OUEwbVhxckhNT1FLQ0pXTExIX0o0dldwckVyMjJyTk1MSm16YmJIRnU3SVl6ZXViS2d6cVk4?oc=5",
+      "date": "2026-12-01T23:29:00.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "Latest Mets injuries & transactions",
+      "link": "https://www.mlb.com/mets/news/mets-injuries-and-roster-moves",
+      "date": "2026-12-01T22:56:00.000Z",
+      "excerpt": "",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    },
+    {
+      "title": "Mets finalize 2-year deal with KBO strikeout artist Thompson",
+      "link": "https://www.mlb.com/mets/news/riley-thompson-mets-free-agent-deal",
+      "date": "2026-12-01T22:51:00.000Z",
+      "excerpt": "",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    },
+    {
+      "title": "New Mets ace Skubal voted back onto union’s executive subcommittee after losing role in ‘miscommunication’ - Trentonian",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdkVReFczQ3h1T1BFeUhoYXNYWU95cjdNaklJT0RYMDc2aGlpYl9vTDJ1endPaHpBeU13NzVCeG9iRlEzUkF0SGJLaVVyNEE2cUdwTkNnRWdiVWM0WnRnTEtIcFd0NUt1RzhqWHpBZjNfSERndVlSVUEwY0I4LXNpVElGREtFX2liZ0NSb3RQcUZ2ME9KT2o5MlBIcHZPN1dPNVk5VWZZM1dSUmxfWFpVTnh1ZEFPYWNYS0Zuc2w2UFRuMkZ4dmVpM192bUlSS0dQZVBQcTNWY05yZw?oc=5",
+      "date": "2026-12-01T22:46:45.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "Tarik Skubal has message for Mets fans about handling pressure and winning in New York - NJ.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWHRYdEFSNEVmekR1T2ZSWTVQWkl5Tm9PV3dSZjRCblY3bFNDdi01MWJOMEdVTWJPUHZKNlpFRXgxREhIUDVPMlF4bktkMy1LMWtZbUhQbGVXbzRDRVJaSWt3eDE2aVA2aC1XY2ttcFRTclMtLVpjcFpyeU1BME92Y042eUx0NkVCNUMzelMxV1d0Wjhxb2NCOGxnTnhoZXJIYXFXWnI3MDQzZ2Q0aDBmSlo4QXJNSWlwQVN3VWIzMkI?oc=5",
+      "date": "2026-12-01T22:40:00.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "Tarik Skubal raises ceiling — and expectations — for ‘even hungrier’ Mets roster - New York Daily News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnExQnhvTXpmbTdWODFmWUtwa2MxckNoSk5lME5kUVlHMkNCRklXbGhpODFRMFlCbTlBblhZMGRTOTliSkNMeFZBQVg2YU4zOEVndHQ1TmtVa0pJU0NGMlFqa2YzbXlIbExOOGxFNVZRbkRIa0JvVjRwZjJBRGo2Wl9CblRrZFQwQmZJQ3c0LTdDRFRRMEJwVGh1MEZGVFAxMkdoVGM5VHpSUm8ydk0xRk5sOU0?oc=5",
+      "date": "2026-12-01T22:19:10.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "See Tarik Skubal put on Mets colors for the first time - Bergen Record",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb3diOG1vN1BwMUJFRkx0Rm9HTzI3dWR0aVZaRmMzMzRXT1pVbE1LMUlNQVRTQm9qY1ViZFB0MzVmOVBUbXRheEwtWWl0Q3dLVmtobWxZeFVvWnNpQzRSblZLTWF2ZGNkcjBtT19GZlg4elFFSktPWGpEMlNqUDJwNDJCcW1kdGIwckhxaGFGb3J2MmhyLXRsNEUxOExlUFhpSVMwS0xUQ2lncVVkU2phMmJSeVR3QVViSzlWSWVJazFBUQ?oc=5",
+      "date": "2026-12-01T21:49:00.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "With Benge, Ewing extended, Mets celebrate many more years of OF 'psychopaths'",
+      "link": "https://www.mlb.com/mets/news/a-j-ewing-talks-contract-extension-with-mets",
+      "date": "2026-12-01T21:43:00.000Z",
+      "excerpt": "",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    },
+    {
+      "title": "Skubal: 'I plan on retiring a New York Met'",
+      "link": "https://www.mlb.com/mets/news/tarik-skubal-introduced-by-mets",
+      "date": "2026-12-01T21:22:00.000Z",
+      "excerpt": "",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    },
+    {
+      "title": "Tarik Skubal introduced by Mets after $450 million contract - ABC7 New York",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1dtSE93TVhxZ0VFUDFmNTRYT2Ffbk40cmNOVjNDOHNITTFBVFRDZVU1OVM1TlUyc2szRWVTUGUwZ1A3a3EwNlN5V0ZKLXV0ZHBnY19uc01CWDNURWNPTXVidGxyZ0pBaUVlLWJ1UjA2R0dVVkM3dkJmX09PWFhYeDM3QjhFby1iNW5j0gGQAUFVX3lxTE9UQlZiM1NjOW51bjNEektBazlvOE9kRnVxcGlsX3RZdGJNLXlmRngzalhJS0VITXpNSzNZQThIWmhQVE50SW1BbmxqMEdycjhmVXVsNmoyUWQ4aVVHRkhCdWVWYzA1RFhUMHJtbEgwNFlVZEZCa1F1SUlWcC0ydVBsOUoyQmJiTXNQOGpwM3hiOA?oc=5",
+      "date": "2026-12-01T20:57:17.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "Mets finalize 3-year deal with lefty reliever Vesia - MLB.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5d3d4alRubmZUZ1I2WmJxVG4tVHdJMXhwQ1packEtR3RDcU1OcS0waTFkSHJmWllCMG85clh3Zkh3aFVlYkdQd284bUpzcldPdkY3UjRXSFNQQzE3SEE?oc=5",
+      "date": "2026-12-01T20:22:29.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "Mets Signing Taiwanese Closer With 97 MPH Fastball - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeG85OFhUbjBma2F3LXBLVzc5dFoyaTZ4NGRKdHdocWM1YWtVV0xYSnNIdmFEbHhQVzdueWtmY2xjZngycS1rTFJoVXhIZU9TOWdKVGlYTDFUdjhSUWJ6Xy1URndVSTFzUmh2Q2VsTUppdkloMGh4ckxFNTZxNnkxOW9ORWRDSUZqaEQ3MUFR?oc=5",
+      "date": "2026-12-01T19:36:53.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "Tarik Skubal ‘plans on retiring’ with Mets as he dons new jersey for first time - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdFJmanBUekR1djBuSTFXMktCX1pZVUh4QjUwYzV0STlQVkZQZlpXSWRON2c3VDl3WFA5WG1zZ0hxdENsY3NkVTVKUkVQOERrOWtkWmVYRTdnSE5IVTE0VkFMV2lvMHgxZ1RYYlBiV3VqY1BENjAyMENTOE1uREREOHlFVUd5UUYtWFhhVms2M2lSMHAxcy1fWGxyT2hqYVhKQ1FCQ1hwYjZWRTQza2ZEdFo1OXo?oc=5",
+      "date": "2026-12-01T19:16:04.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "mets"
+    },
+    {
+      "title": "Jaspers Fall to Fordham Rams in Battle of the Bronx - The Quadrangle",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEp3SDVDQkxpd0sxT29hREpzTy1ZUU5ZaTdhN2ljRDBxR0ZrdXRsT05TbVRJR0d5VEZRYmhVTHFMNDRZVVBJU29ldGVhRUVjNmJuWEZnRTR0ei0yVW84alhMNmJQQ29leGNJUVF0b0RiWDhDRU9mSFAtbEhiRGpBWTNISTJXclp4TlE?oc=5",
+      "date": "2026-12-01T19:00:00.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "Mets finalize Benge's 8-year extension through 2034",
+      "link": "https://www.mlb.com/mets/news/carson-benge-mets-extension",
+      "date": "2026-12-01T18:53:00.000Z",
+      "excerpt": "",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    },
+    {
+      "title": "Mets sign starting pitcher Riley Thompson after two-year stint in Korea",
+      "link": "https://nypost.com/2026/12/01/sports/mets-sign-starting-pitcher-riley-thompson-after-two-year-stint-in-korea/",
+      "date": "2026-12-01T15:35:35.000Z",
+      "excerpt": "The Mets are getting a last lick of the free agency apple and signed an MLB reject who had big success in the KBO.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "Women's Basketball Opens A10 Play by Hosting Davidson",
+      "link": "https://fordhamsports.com/news/2026/12/1/womens-basketball-opens-a10-play-by-hosting-davidson.aspx",
+      "date": "2026-12-01T14:00:00.000Z",
+      "excerpt": "BRONX, N.Y. – Fordham women's basketball (5-4, 0-0) opens Atlantic 10 play on Wednesday evening, as they welcome Davidson (3-5, 0-0) to Rose Hill Gym. Tip-off will come at 6 p.m.",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Mets finalize 3-year deal with lefty reliever Vesia",
+      "link": "https://www.mlb.com/mets/news/alex-vesia-mets-contract",
+      "date": "2026-11-30T23:06:00.000Z",
+      "excerpt": "",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    },
+    {
+      "title": "Men’s Basketball Hosts Boston University on Tuesday",
+      "link": "https://fordhamsports.com/news/2026/11/30/mens-basketball-mens-basketball-hosts-boston-university-on-tuesday.aspx",
+      "date": "2026-11-30T22:06:00.000Z",
+      "excerpt": "The Fordham University Rams continue the 2026-27 season, Fordham's 124th season of basketball, on Tuesday, December 1, as they host the Boston University Terriers in the histori...",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Fordham Rams at George Mason Patriots - WNCAAB Game Summary - Feb 10, 2027 - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53NmNxYTN4aWNFM0x3Zkc0SjhNZ28wUjZrTXUxbHIwS256Zmd5TGdpVG5PaTZVMnhVcWVXS24tSUJlbUpEU1h2SHdkN1RZNWpZMTdKZms0T0JqWkhVZzNhT2pqWnQxaG5tSHRWSEZ1eUZuRFk?oc=5",
+      "date": "2026-11-30T20:40:57.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "Lateef Patrick, Jr. Named Atlantic 10 Co-Player of the Week",
+      "link": "https://fordhamsports.com/news/2026/11/30/mens-basketball-lateef-patrick-jr-named-atlantic-10-co-player-of-the-week.aspx",
+      "date": "2026-11-30T18:55:00.000Z",
+      "excerpt": "Fordham senior guard Lateef Patrick, Jr. was named the Under Armour Atlantic 10 Men's Basketball Co-Player of the Week it was announced by the league today.",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Fordham takes on Boston University after Patrick's 33-point outing - FOX Sports",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3BBM05WSXctMFNCaDA4RUdxSVFQcE1zVHBTNWNqRFg5UHUyc1MyVjNlMDNkQmF2eFh1eF82dWd4YngyVzV0ZnZLQkVhVDE3Tnp6dUJ0WTNGYTVKSTdCZVZMZ0I3aFlYekZJTU5GR1Fua3R0UkhBQjNOYXN0MDZRMFoxV1dvOWVUaVpfd01KVkU1MFZXaHNHSnE0ZVluVUk0bW92RmJn?oc=5",
+      "date": "2026-11-30T09:24:23.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "Women's Basketball Unable to Hold off Hofstra",
+      "link": "https://fordhamsports.com/news/2026/11/29/womens-basketball-unable-to-hold-off-hofstra.aspx",
+      "date": "2026-11-30T01:44:00.000Z",
+      "excerpt": "BRONX, N.Y. – Fordham women's basketball (5-4, 0-0) was unable to gain the edge in a Sunday evening nailbiter, falling 65-59 to Hofstra (3-3, 0-0).",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Lateef Patrick, Jr.’s Career-High Leads Men’s Basketball Past Harvard",
+      "link": "https://fordhamsports.com/news/2026/11/28/mens-basketball-lateef-patrick-jrs-career-high-leads-mens-basketball-past-harvard.aspx",
+      "date": "2026-11-28T22:02:00.000Z",
+      "excerpt": "Men's basketball defeats Harvard, 63-60.",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Fordham 63-60 Harvard (29 Nov, 2026) Game Recap - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10RDBCWmZpWTRiNzBZMjhkM0RKTmhnRUU0NHBsbXczcUltR0xnR1lCbVVmZkFmSlRDaE9iUU8yM1VzalFpajBrR3NGZFNUQmRoMzhHZ3pEV3Y5dlN5MVQ3QmdCbTRmZXo5NWFoQTcxZUlJN0tlckxMQ19B?oc=5",
+      "date": "2026-11-28T21:56:58.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "Fordham Rams vs. Harvard Crimson: Game Highlights - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GZEdhNnppRVpJcXMtTjVtdUVNV3R5ZWJjQVRVTUVmcHhTYUFCLTlKa3dsa2h2YkFDX1B4WHVEZmYzY1VGWDdJZE5UNmZ6MVRES0xEaVd1YWtiZVM4ZW9xdWtCTGlnUjFCSzdfRTZR?oc=5",
+      "date": "2026-11-28T21:08:24.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "VCU Rams @ Fordham Rams: Live game updates, stats, play-by-play - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90N3VheGczZTYyazNUR0U1MGFFNDJRYnU1N3JEWEFsbnZBQmxXdTI5Mk1ocmllb2RKaTI3NlFVT0ljWXFTX1A2Z3Q1RmFlNkJhWGFuRnBrQmZ1RkU1RGV3dE9mek0yRHd1S1ZXQnRtdk9wb2NT?oc=5",
+      "date": "2026-11-28T17:31:38.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "Women's Basketball To Host Hofstra on Sunday",
+      "link": "https://fordhamsports.com/news/2026/11/28/womens-basketball-to-host-hofstra-on-sunday.aspx",
+      "date": "2026-11-28T15:00:00.000Z",
+      "excerpt": "BRONX, N.Y. – Coming out of the Thanksgiving break, Fordham women's basketball (5-3, 0-0) will host Hofstra (2-3, 0-0) on Sunday afternoon. Tip-off in Rose Hill Gymnasium will c...",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Men’s Basketball Travels to Harvard on Saturday",
+      "link": "https://fordhamsports.com/news/2026/11/27/mens-basketball-mens-basketball-travels-to-harvard-on-saturday.aspx",
+      "date": "2026-11-27T23:24:00.000Z",
+      "excerpt": "Men's basketball travels to Harvard on Saturday.",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Fordham Rams Player Stats 2026 - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZ4dVNYd3k4c3lTQlpjak85c0JOeWFFdWRscnJ4U0NXTlVydnZLbUhEWWI0YUl1dnpCeHFRX2Q0ZU9oR3FuTS1NekhXVUs3WFVGZHppZkxnLTVlbkVWakMxYVBHTHc5UXJTWUpxNTFpRDhVMzFEWmdsOFlzaHNMMm5PMWpRSTBlRkE?oc=5",
+      "date": "2026-11-27T19:36:21.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "Davidson Wildcats @ Fordham Rams: Live game updates, stats, play-by-play - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3AwSXhwZURidEVnNkNNSzJXTW1PM21nWm1oZ1FxYnBjNlpDNTRNcUNyMjRUUHB4b1Zid0QtS3JBTXVDM3pUTjhhX0ROcVNCRndWZDM1M3JPb2xiOVM4Wk1NOTd1b1BfREZub0lvZ2NkaGZnd2FSZkFuZTlUYmcxa2M5T00?oc=5",
+      "date": "2026-11-27T13:52:34.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "Fordham MBB: Rams leave Feast Week with 6-2 record - A10Talk",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd0JpQ0VCTjNCV09DcWR4U1RMVjFLX2VuY3JTMF9jT2Q3NGZZZzNNQUVrajNvNVBuSkNSaV9YU3VlbV9KczRHSFE1MjhjMlUxSTdqSVd4M0NlcUptaS05N25WVE9YcUNGVG55cGtOalNkWllPazBzNk1Bai16b0g1blJRdGpWQmUyQmZlZGtkdmFrQQ?oc=5",
+      "date": "2026-11-27T06:17:46.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "Women’s Tennis Signs Three for 2027-28",
+      "link": "https://fordhamsports.com/news/2026/11/25/womens-tennis-womens-tennis-signs-three-for-2027-28.aspx",
+      "date": "2026-11-25T23:02:00.000Z",
+      "excerpt": "Women's tennis signs three for 2027-28.",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Kevin Odih and Lateef Patrick, Jr. Lead Men’s Basketball Past Mercy",
+      "link": "https://fordhamsports.com/news/2026/11/25/mens-basketball-kevin-odih-and-lateef-patrick-jr-lead-mens-basketball-past-mercy.aspx",
+      "date": "2026-11-25T19:38:00.000Z",
+      "excerpt": "Men's basketball defeats Mercy, 104-56.",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Mercy vs. Fordham Rams: Game Highlights - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52NFFud29mc1ROd20zYVRMUDRZR0p4TDdmWlVHWVprTzg0U0JSQmllV1pHVVI2N25GN0d0bkgwOTM5S3Q1QVBONmNJY09HUTBjRVlXVmhBaFBDdnNzNFZSWk5NVWJDZVcxblRGYklB?oc=5",
+      "date": "2026-11-25T18:17:15.000Z",
+      "excerpt": "",
+      "source": "Google News",
+      "beat": "fordham"
+    },
+    {
+      "title": "Osmun Earns Academic All-Patriot League Honors",
+      "link": "https://fordhamsports.com/news/2026/11/25/football-osmun-earns-academic-all-patriot-league-honors.aspx",
+      "date": "2026-11-25T16:02:00.000Z",
+      "excerpt": "BRONX, N.Y. – Senior linebacker Andrew Osmun of the Fordham University football team was named to the Academic All-Patriot League Football Team.",
+      "source": "Fordham Athletics",
+      "beat": "fordham"
+    },
+    {
+      "title": "Where Mets could turn next to bolster rotation after Tarik Skubal splash",
+      "link": "https://nypost.com/2026/11/24/sports/where-mets-could-turn-next-to-bolster-rotation-after-tarik-skubal-splash/",
+      "date": "2026-11-25T00:53:26.000Z",
+      "excerpt": "The Mets have their ace, though they aren’t necessarily finished reshaping their starting rotation.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "The biggest Mets questions surrounding Tarik Skubal’s historic megadeal",
+      "link": "https://nypost.com/2026/11/23/sports/the-biggest-mets-questions-surrounding-tarik-skubals-historic-megadeal/",
+      "date": "2026-11-24T00:39:44.000Z",
+      "excerpt": "Answering the biggest questions about Tarik Skubal, the contract and the Mets' outlook.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "How Tarik Skubal went from basketball dreams to a historic $450 million Mets deal: ‘This guy is just different’",
+      "link": "https://nypost.com/2026/11/23/sports/tarik-skubal-went-from-basketball-dreams-to-450-million-mets-deal/",
+      "date": "2026-11-23T23:42:35.000Z",
+      "excerpt": "Two-time Cy Young winner Tarik Skubal has agreed to a historic nine-year, $450M deal with the Mets, the richest pitcher contract in MLB history.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "Mets sign Paul Goldschmidt away from Yankees after Tarik Skubal splash",
+      "link": "https://nypost.com/2026/11/23/sports/mets-sign-paul-goldschmidt-away-from-yankees-after-tarik-skubal-splash/",
+      "date": "2026-11-23T15:11:37.000Z",
+      "excerpt": "The Mets weren't stopping at Tarik Skubal.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "Tarik Skubal signing with Mets in $450 million stunner as sweepstakes end with latest mega-deal",
+      "link": "https://nypost.com/2026/11/22/sports/tarik-skubal-signing-with-mets-in-450-million-stunner/",
+      "date": "2026-11-22T22:00:07.000Z",
+      "excerpt": "The prize of this offseason’s free-agent class has become the newest high-priced asset in team owner Steve Cohen’s portfolio.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "Mets can’t neglect their need to fill an important void in the lineup",
+      "link": "https://nypost.com/2026/11/21/sports/mets-cant-neglect-their-need-to-fill-an-important-void-in-the-lineup/",
+      "date": "2026-11-22T00:11:07.000Z",
+      "excerpt": "The short answer is there’s a dearth of right-handed bats within major league baseball, and the Mets are particularly strapped.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "The Mets have a tortured history of adding Cy Young winners. Could Tarik Skubal end the misery?",
+      "link": "https://nypost.com/2026/11/20/sports/tarik-skubal-would-join-wacky-history-of-cy-young-mets-acquisitions/",
+      "date": "2026-11-20T11:40:00.000Z",
+      "excerpt": "The Mets also have no shortage of former Cy Young award winners they acquired, many of whom were on the backside of their careers.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "The ‘math’ Scott Boras believes will be an incredible boon to Tarik Skubal winners",
+      "link": "https://nypost.com/2026/11/11/sports/math-behind-team-that-snags-tarik-skubal-scott-boras/",
+      "date": "2026-11-12T04:12:24.000Z",
+      "excerpt": "Scott Boras’ “math” tells him an ace of Tarik Skubal’s caliber translates into World Series title possibilities for the team that lands him.",
+      "source": "New York Post",
+      "beat": "mike"
+    },
+    {
+      "title": "Solve today's Mets trivia puzzle",
+      "link": "https://www.mlb.com/app/atbat/mets/daily-walkoff",
+      "date": "2026-02-03T15:08:08.000Z",
+      "excerpt": "",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    },
+    {
+      "title": "Mets' Top 30 Prospects list",
+      "link": "https://www.mlb.com/milb/prospects/2026/mets/",
+      "date": "2024-03-04T18:00:00.000Z",
+      "excerpt": "Who do the Mets have in the pipeline? Get scouting reports, video, stats, projected ETAs and more for New York's Top 30 Prospects.",
+      "source": "MLB.com Mets",
+      "beat": "mets"
+    }
+  ],
+  "videos": []
+}
