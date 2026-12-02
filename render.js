@@ -87,10 +87,5 @@
       s.querySelector('.links').innerHTML = soc.map(([n, u]) =>
         '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(n) + '</a>').join('');
     }
-    const ct = $('contact-box');
-    if (ct && c.contactEmail) {
-      ct.style.display = '';
-      ct.querySelector('.links').innerHTML = '<a href="mailto:' + esc(c.contactEmail) + '">' + esc(c.contactEmail) + '</a>';
-    }
   }).catch(() => {});
 })();

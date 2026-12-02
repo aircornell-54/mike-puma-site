@@ -63,3 +63,16 @@ footer{border-top:4px double var(--ink);text-align:center;font-family:'JetBrains
   .layout{grid-template-columns:minmax(0,1fr)}
   .col-main{order:1}.col-right{order:2}.col-left{order:3}
 }
+
+.btn{display:block;text-align:center;background:var(--blue);color:#fff;text-decoration:none;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:1px;padding:10px 14px}
+.btn:hover{background:var(--orange)}
+button.btn{width:100%;border:0;cursor:pointer;font-size:17px}
+.form label.f{display:block;font-family:'JetBrains Mono',monospace;font-size:12px;text-transform:uppercase;margin:16px 0 4px}
+.form input[type=text],.form input[type=email],.form textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--ink);background:var(--card)}
+.form textarea{min-height:150px}
+.form fieldset{border:1px solid var(--ink);background:var(--card);padding:10px 14px;margin:16px 0 0}
+.form legend{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:1px;padding:0 6px}
+.form .opt{display:flex;gap:10px;align-items:center;padding:6px 0;cursor:pointer}
+.form .opt input{width:18px;height:18px}
+.form .hp{position:absolute;left:-9999px}
+.msg{margin-top:14px;padding:10px 12px;border:1px solid var(--ink);background:var(--card)}
