@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T10:54:33.274Z",
+ "updatedAt": "2026-12-04T17:25:13.838Z",
  "status": [
   {
    "beat": "mike",
@@ -40,11 +40,56 @@
  ],
  "stories": [
   {
+   "title": "George Kittle has cold 7-word response to latest twist in Kyle Juszczyk-Nick Emmanwori wife drama",
+   "link": "https://nypost.com/2026/12/04/sports/george-kittle-7-word-response-kyle-juszczyk-nick-emmanwori-wife-drama/",
+   "date": "2026-12-04T17:11:28.000Z",
+   "excerpt": "The drama surrounding Kyle Juszczyk’s claim that Nick Emmanwori threatened to spit on his wife has followed the San Francisco 49ers into their upcoming game against the New York...",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FGettyImages-2305491273-4.jpg?w%3D1024",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "Kristof Magony Wins NCAA Division I Elite Student-Athlete Award for Men's Water Polo",
+   "link": "https://fordhamsports.com/news/2026/12/4/kristof-magony-wins-ncaa-division-i-elite-student-athlete-award-for-mens-water-polo.aspx",
+   "date": "2026-12-04T15:16:00.000Z",
+   "excerpt": "Junior goalie Kristof Magony was named recipient of the NCAA Elite Scholar-Athlete Award for National Collegiate Men's Water Polo on Thursday.",
+   "image": "https://fordhamsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/Award.jpg",
+   "source": "Fordham Athletics",
+   "beat": "fordham"
+  },
+  {
+   "title": "Women's Basketball Continues Non-Conference Play Against CCSU",
+   "link": "https://fordhamsports.com/news/2026/12/4/womens-basketball-continues-non-conference-play-against-ccsu.aspx",
+   "date": "2026-12-04T15:00:00.000Z",
+   "excerpt": "BRONX, N.Y. – Fordham women's basketball (5-5, 0-1) continues its non-conference stretch of play by hosting Central Connecticut State (3-6, 0-0) on Saturday afternoon. The Rams...",
+   "image": "https://fordhamsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/0Y9A5242.JPG",
+   "source": "Fordham Athletics",
+   "beat": "fordham"
+  },
+  {
+   "title": "The Giants already made a statement this season — now they can back it up",
+   "link": "https://nypost.com/2026/12/04/sports/giants-can-back-up-j-j-mccarthy-revival-by-beating-49ers/",
+   "date": "2026-12-04T12:56:05.000Z",
+   "excerpt": "The thing about good teams is that wins like those aren’t anomalies.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F21-new-york-giants-cornerback-149784972.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "What Tarik Skubal can share with his Mets teammates could be transformative: ‘I would hire him as a coach’",
+   "link": "https://nypost.com/2026/12/04/sports/what-tarik-skubal-can-share-with-mets-teammates-could-be-transformative/",
+   "date": "2026-12-04T11:40:00.000Z",
+   "excerpt": "The Mets' newest ace should have little trouble commanding respect from a young ensemble of pitchers that can only benefit from his presence.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnew-york-mets-left-handed-150604113_3b70e0.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "mike"
+  },
+  {
    "title": "Water Polo Opens NCAA Championship on Friday vs. Princeton",
    "link": "https://fordhamsports.com/news/2026/12/4/mens-water-polo-water-polo-opens-ncaa-championship-on-friday-vs-princeton.aspx",
    "date": "2026-12-04T06:02:00.000Z",
    "excerpt": "The 2026 Fordham water polo squad, ranked fifth in the nation, opens play at the 2026 NCAA Championship on Friday, December 4, by facing the #6 Princeton University Tigers at th...",
-   "image": "https://fordhamsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/WP_NCAA_1.jpg",
+   "image": "https://fordhamsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/WP_pre_main.jpg",
    "source": "Fordham Athletics",
    "beat": "fordham"
   },
