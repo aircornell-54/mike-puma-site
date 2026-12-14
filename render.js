@@ -75,7 +75,7 @@
     }
 
     const stamp = $('updated');
-    if (stamp && data.updatedAt) stamp.textContent = 'Updated ' + fmt(data.updatedAt);
+    if (stamp && data.updatedAt) stamp.textContent = 'Last updated ' + new Date(data.updatedAt).toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' Eastern';
   }).catch(() => {});
 
   // Social and contact boxes come from config.json
