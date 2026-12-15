@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T18:24:32.225Z",
+ "updatedAt": "2026-12-15T22:21:28.382Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,24 @@
   }
  ],
  "stories": [
+  {
+   "title": "Four Rams Earn Academic All-District Honors",
+   "link": "https://fordhamsports.com/news/2026/12/15/womens-volleyball-four-rams-earn-academic-all-district-honors.aspx",
+   "date": "2026-12-15T21:41:00.000Z",
+   "excerpt": "BRONX, N.Y. – Senior Tatum Holderied, junior Mila Micunovic, junior Özge Özaslan, and junior Bridget Woodruff were named to the Academic All-District Team by College Sports Comm...",
+   "image": "https://fordhamsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/alldistrictwebsite.jpg",
+   "source": "Fordham Athletics",
+   "beat": "fordham"
+  },
+  {
+   "title": "Brian Burns tells The Post why ‘it hurts’ watching Giants’ playoff push after season-ending injury",
+   "link": "https://nypost.com/2026/12/15/sports/brian-burns-tells-the-post-why-it-hurts-watching-giants-playoff-push/",
+   "date": "2026-12-15T19:27:20.000Z",
+   "excerpt": "He has been chasing a playoff berth his entire eight-year career and cruelly can’t contribute with the Giants (7-5-1) in a tight NFC East race as he recovers from ACL surgery.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-bronx-ny-handed-toys-152248215.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
   {
    "title": "Giants still huge favorites to win NFC East — but Commanders are gaining fast",
    "link": "https://nypost.com/2026/12/15/betting/giants-still-huge-favorites-to-win-nfc-east-but-commanders-are-gaining-fast/",
