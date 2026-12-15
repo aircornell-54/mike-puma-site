@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T10:50:41.734Z",
+ "updatedAt": "2026-12-15T14:56:01.460Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,15 @@
   }
  ],
  "stories": [
+  {
+   "title": "NFL Power Rankings for Week 15: Bears get big NFC wake-up call",
+   "link": "https://nypost.com/2026/12/15/sports/nfl-power-rankings-for-week-15-bears-get-big-nfc-wake-up-call/",
+   "date": "2026-12-15T11:00:00.000Z",
+   "excerpt": "The Bears better keep their eyes on the windshield and not in the rearview mirror.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fchicago-bears-running-back-kyle-152051095.jpg?w%3D1024",
+   "source": "New York Post",
+   "beat": "giants"
+  },
   {
    "title": "The mounting defensive issues the Giants need to fix — fast",
    "link": "https://nypost.com/2026/12/14/sports/the-mounting-defensive-issues-the-giants-need-to-fix-fast/",
