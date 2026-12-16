@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T13:59:35.955Z",
+ "updatedAt": "2026-12-16T17:39:51.809Z",
  "status": [
   {
    "beat": "mike",
@@ -22,8 +22,8 @@
   {
    "beat": "fordham",
    "source": "Fordham Athletics",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "Unable to parse XML."
   },
   {
    "beat": "fordham",
