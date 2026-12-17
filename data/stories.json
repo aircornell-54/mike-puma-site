@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T14:00:12.980Z",
+ "updatedAt": "2026-12-17T17:40:27.719Z",
  "status": [
   {
    "beat": "mike",
@@ -40,7 +40,16 @@
  ],
  "stories": [
   {
-   "title": "Breakout running back Bucky Irving’s sudden NFL exit has some puzzled, and some crossing their fingers",
+   "title": "Giants sign Jarvis Brownlee days after getting dumped by Jets",
+   "link": "https://nypost.com/2026/12/17/sports/giants-sign-jarvis-brownlee-days-after-getting-dumped-by-jets/",
+   "date": "2026-12-17T15:27:37.000Z",
+   "excerpt": "The 25-year-old just got upgraded to a playoff race without leaving home.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnew-york-jets-defensive-back-152289436_9f0cee.jpg?w%3D1024",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "Breakout running back Bucky Irving’s sudden NFL exit has some puzzled and some crossing their fingers",
    "link": "https://nypost.com/2026/12/17/sports/bucky-irvings-nfl-exit-has-some-puzzled-some-crossing-their-fingers/",
    "date": "2026-12-17T12:40:00.000Z",
    "excerpt": "For Giants safety Tyler Nubin, the reaction to seeing the chaos swirling around Bucky Irving is a concern for his friend.",
