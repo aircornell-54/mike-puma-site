@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T09:51:36.530Z",
+ "updatedAt": "2026-12-18T13:56:50.682Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,15 @@
   }
  ],
  "stories": [
+  {
+   "title": "Two bust-to-boom QBs have turned Giants-Browns into the biggest game no one saw coming",
+   "link": "https://nypost.com/2026/12/18/sports/two-bust-to-boom-qbs-have-turned-giants-browns-into-must-see-game/",
+   "date": "2026-12-18T12:40:00.000Z",
+   "excerpt": "On Sunday, they meet at MetLife Stadium with postseason spots potentially on the line and little room for error.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fj-j-mccarthy-18-new-152076468.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
   {
    "title": "Abdul Carter, Giants itching for a ‘playoff environment’ for critical matchup with Browns",
    "link": "https://nypost.com/2026/12/17/sports/giants-itching-for-playoff-environment-for-browns-matchup/",
