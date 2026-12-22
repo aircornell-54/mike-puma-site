@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T14:05:27.256Z",
+ "updatedAt": "2026-12-22T17:48:45.941Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,24 @@
   }
  ],
  "stories": [
+  {
+   "title": "The Jets need to answer the John Harbaugh question",
+   "link": "https://nypost.com/2026/12/22/sports/jets-aaron-glenn-dilemma-do-they-need-a-john-harbaugh/",
+   "date": "2026-12-22T12:45:14.000Z",
+   "excerpt": "An all-important question looms for Woody Johnson in what to do with head coach Aaron Glenn.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fhead-coach-aaron-glenn-new-152781888.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "NFL Power Rankings for Week 16: The NFC playoff puzzle has no easy solution",
+   "link": "https://nypost.com/2026/12/22/sports/nfl-power-rankings-for-week-16-the-nfc-playoff-puzzle-has-no-easy-solution/",
+   "date": "2026-12-22T11:00:00.000Z",
+   "excerpt": "One of the 10 best teams in the NFL right now isn’t going to make the playoffs.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fpasses-los-angeles-chargers-first-152519176.jpg?w%3D1024",
+   "source": "New York Post",
+   "beat": "giants"
+  },
   {
    "title": "Why John Harbaugh made ‘tough call’ to bench Von Miller for Giants",
    "link": "https://nypost.com/2026/12/22/sports/john-harbaugh-made-tough-call-to-bench-von-miller-for-giants/",
