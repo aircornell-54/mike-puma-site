@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:05:25.327Z",
+ "updatedAt": "2026-12-22T05:53:49.018Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,33 @@
   }
  ],
  "stories": [
+  {
+   "title": "Why John Harbaugh made ‘tough call’ to bench Von Miller for Giants",
+   "link": "https://nypost.com/2026/12/22/sports/john-harbaugh-made-tough-call-to-bench-von-miller-for-giants/",
+   "date": "2026-12-22T05:15:32.000Z",
+   "excerpt": "From one great to another, John Harbaugh said sorry to Von Miller.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnew-york-giants-linebacker-von-152763152.jpg?w%3D1024",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "Giants getting what they long dreamt of from bevy of top 10 picks",
+   "link": "https://nypost.com/2026/12/21/sports/giants-getting-what-they-dreamt-of-from-top-10-draft-picks/",
+   "date": "2026-12-22T02:33:00.000Z",
+   "excerpt": "The Giants are finally reaping the draft rewards for disastrous seasons instead of wasting premium assets on Eli Apple, Kadarius Toney and Evan Neal.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fgiants-wide-receiver-malik-nabers-152777433_c436ae.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "The Giants stuck with it — and are on the brink of their NFC East reward",
+   "link": "https://nypost.com/2026/12/21/sports/the-giants-stuck-with-it-and-are-on-the-brink-of-their-nfc-east-reward/",
+   "date": "2026-12-22T00:08:28.000Z",
+   "excerpt": "Meaningful games in December are already upon us and there will be more of the same in the new year.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fgiants-wide-receiver-malik-nabers-152787659.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
   {
    "title": "Giants On Verge Of Clinching First Division Title Since 2011 | Blue Rush",
    "link": "https://nypost.com/video/giants-on-verge-of-clinching-first-division-title-since-2011-blue-rush/",
