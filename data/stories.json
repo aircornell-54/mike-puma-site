@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:54:19.107Z",
+ "updatedAt": "2026-12-23T14:03:16.103Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,15 @@
   }
  ],
  "stories": [
+  {
+   "title": "How the NFC East embarrassingly collapsed around the Giants",
+   "link": "https://nypost.com/2026/12/23/sports/how-long-can-giants-control-nfc-east-with-cowboys-eagles-in-disarray/",
+   "date": "2026-12-23T11:20:00.000Z",
+   "excerpt": "The NFC East is among the worst. What is fascinating is where this goes from here.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F11-12-26-washington-commanders-148558610.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
   {
    "title": "Giants can’t let running game rebirth be a one-off showing",
    "link": "https://nypost.com/2026/12/22/sports/giants-cant-let-running-game-rebirth-be-a-one-off-showing/",
