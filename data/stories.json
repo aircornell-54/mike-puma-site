@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T21:25:40.725Z",
+ "updatedAt": "2026-12-28T07:59:52.369Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,24 @@
   }
  ],
  "stories": [
+  {
+   "title": "Giants are in NFC East drivers seat ahead of critical Lions matchup",
+   "link": "https://nypost.com/2026/12/27/sports/giants-are-in-nfc-east-drivers-seat-but-commanders-have-hope/",
+   "date": "2026-12-28T00:58:27.000Z",
+   "excerpt": "No clinching anything just yet for the Giants.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FGettyImages-2311847210.jpg?w%3D1024",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "Daniel Jones flounders in first start for Falcons",
+   "link": "https://nypost.com/2026/12/27/sports/daniel-jones-flounders-in-first-start-for-falcons/",
+   "date": "2026-12-27T23:24:49.000Z",
+   "excerpt": "The veteran quarterback struggled to get Atlanta's offense going Sunday in a 26-9 loss to the Buccaneers at Mercedes-Benz Stadium, dropping the Falcons to 4-11.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FGettyImages-2311913175.jpg?w%3D1024",
+   "source": "New York Post",
+   "beat": "giants"
+  },
   {
    "title": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win",
    "link": "https://nypost.com/2026/12/26/sports/giants-path-to-nfc-east-title-gets-more-complicated-with-commanders-win/",
