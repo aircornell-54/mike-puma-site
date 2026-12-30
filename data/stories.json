@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T07:51:13.411Z",
+ "updatedAt": "2026-12-30T16:57:28.780Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,24 @@
   }
  ],
  "stories": [
+  {
+   "title": "Eli Manning’s latest Hall of Fame snub misses his pivotal role in NFL history",
+   "link": "https://nypost.com/2026/12/30/sports/eli-mannings-latest-hall-of-fame-snub-misses-his-pivotal-nfl-role/",
+   "date": "2026-12-30T12:40:00.000Z",
+   "excerpt": "Manning is a part of the story of professional football. Stats be damned.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fquarterback-eli-manning-10-new-152497537.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "How the Giants are leaning on their rookies to help fuel playoff push",
+   "link": "https://nypost.com/2026/12/30/sports/how-giants-are-leaning-on-their-rookies-to-help-fuel-playoff-push/",
+   "date": "2026-12-30T11:20:00.000Z",
+   "excerpt": "Unlike so many previous years with so many Giants rookies, this group is experiencing far more winning than losing.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FGettyImages-2310398585.jpg?quality%3D90%26strip%3Dall",
+   "source": "New York Post",
+   "beat": "giants"
+  },
   {
    "title": "Giants get the unpredictability of Jameis Winston back at critical time",
    "link": "https://nypost.com/2026/12/29/sports/giants-get-the-unpredictability-of-jameis-winston-at-critical-time/",
