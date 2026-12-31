@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T07:54:32.733Z",
+ "updatedAt": "2026-12-31T17:07:39.509Z",
  "status": [
   {
    "beat": "mike",
@@ -39,6 +39,24 @@
   }
  ],
  "stories": [
+  {
+   "title": "Aaron Rodgers shares update on his whereabouts as Giants rumors swirl",
+   "link": "https://nypost.com/2026/12/31/sports/aaron-rodgers-shares-update-on-his-whereabouts-as-giants-rumors-swirl/",
+   "date": "2026-12-31T15:14:12.000Z",
+   "excerpt": "Aaron Rodgers seems content as fans of the Giants and beyond wonder if the 43-year-old quarterback will return to the NFL this season.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Frodgers_5f7c1d.jpg?w%3D595",
+   "source": "New York Post",
+   "beat": "giants"
+  },
+  {
+   "title": "Giants sought Daniel Jones reunion after J.J. McCarthy injury",
+   "link": "https://nypost.com/2026/12/31/sports/giants-sought-daniel-jones-reunion-after-j-j-mccarthy-injury/",
+   "date": "2026-12-31T12:16:52.000Z",
+   "excerpt": "The Giants tried to turn to an old friend following the injury that has sidelined starting quarterback J.J. McCarthy.",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fwalks-off-field-loss-tampa-153160393_718c65.jpg?w%3D1024",
+   "source": "New York Post",
+   "beat": "giants"
+  },
   {
    "title": "Giants get fully shut out of Pro Bowl in snub stunner",
    "link": "https://nypost.com/2026/12/30/sports/giants-get-fully-shut-out-of-pro-bowl-in-stunner/",
